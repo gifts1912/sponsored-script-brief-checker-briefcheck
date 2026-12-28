@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 (2026-12-28)
+
+- Re-published package version (`0.1.3`) to supersede a staged npm registry conflict on `0.1.2` so `sponsored-script-brief-checker-briefcheck-mcp`, Official MCP Registry (`com.zhiyuanv/briefcheck`), and LobeHub MCP stay aligned.
+
 ## 0.1.2 (2026-12-28)
 
 - **End-to-End Confidential Deal Fee & Contact Masking**: Internal sponsorship quotes, rate cards, budgets, and contact handles are masked across extracted requirement lists, CLI output, and MCP host payloads while preserving public retail prices and local project storage.

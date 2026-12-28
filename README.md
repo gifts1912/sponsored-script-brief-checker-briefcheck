@@ -32,7 +32,7 @@ npx -y sponsored-script-brief-checker-briefcheck-mcp@latest install
 
 ### VS Code, Cursor, Windsurf and TRAE Extension
 
-Install **`Sponsored Script & Brief Checker · BriefCheck`** (`inkmap.briefcheck-vscode`) from **VS Code Marketplace** or **Open VSX**, or download `briefcheck-0.1.2.vsix` from GitHub Releases, then click **BriefCheck** in the bottom status bar to open the local studio.
+Install **`Sponsored Script & Brief Checker · BriefCheck`** (`inkmap.briefcheck-vscode`) from **VS Code Marketplace** or **Open VSX**, or download `briefcheck-0.1.3.vsix` from GitHub Releases, then click **BriefCheck** in the bottom status bar to open the local studio.
 
 ## 能做什么
 
