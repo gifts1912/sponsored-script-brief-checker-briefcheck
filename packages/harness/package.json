@@ -1,6 +1,6 @@
 {
   "name": "dsh-sponsored-script-brief-checker-briefcheck",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your sponsored post or video script with quotes, flag missed selling points, ad-law conflicts and revision regressions. Local.",
   "homepage": "https://zhiyuanv.com/briefcheck.html",
   "repository": {

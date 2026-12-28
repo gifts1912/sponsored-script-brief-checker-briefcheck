@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.2 (2026-12-28)
+
+- **End-to-End Confidential Deal Fee & Contact Masking**: Internal sponsorship quotes, rate cards, budgets, and contact handles are masked across extracted requirement lists, CLI output, and MCP host payloads while preserving public retail prices and local project storage.
+- **Sharper Brand Typo & Brief Extraction Accuracy**: Added body-only edit-distance (`1..2`) brand/model typo detection independent of hashtags, particle-trimmed CJK product name matching, binary magic-byte and size guards, and cleaner contact/conflict separation.
+- **DeepSeek Harness Sidebar Layout & WCAG 2.1 AA Polish**: Fixed `[hidden]` tab panel visibility and empty-state toolbar controls, upgraded dark/light button contrast (`20/20` WCAG AA pairs, `0` `axe-core` violations), and eliminated horizontal overflow down to 390px sidebars.
+- **Full Bilingual Demo, Export & Cross-Platform Parity**: Added complete English built-in demo, localized `.xlsx`/`.md` 3-sheet traceability matrices, `--comments-docx` CLI alias, Windows UTF-8/UTF-16 BOM tolerance, and read-only `HOME` sandbox fallback across macOS and Windows DeepSeek Harness (`0.3.0-rc.4`/`0.3.0-rc.5`/`0.4.0-rc.1`).
+
 ## 0.1.1 (2026-12-28)
 
 - Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.
