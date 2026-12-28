@@ -1,0 +1,49 @@
+{
+  "name": "briefcheck-marketplace",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "plugins": [
+    {
+      "name": "briefcheck",
+      "source": "./packages/claude-plugin",
+      "description": "Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your sponsored post or video script with quotes, flag missed selling points, ad-law conflicts and revision regressions. Local.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Zhiyuan Vision",
+        "email": "contact@zhiyuanv.com",
+        "url": "https://zhiyuanv.com"
+      },
+      "license": "SEE LICENSE IN LICENSE.md",
+      "category": "productivity",
+      "homepage": "https://zhiyuanv.com/briefcheck.html",
+      "repository": "https://github.com/gifts1912/sponsored-script-brief-checker-briefcheck",
+      "keywords": [
+        "商单脚本检查",
+        "Brief核对",
+        "商单",
+        "商单脚本",
+        "广告脚本",
+        "brief核对",
+        "品牌方",
+        "达人",
+        "返稿",
+        "种草文案",
+        "脚本审核",
+        "交付核对",
+        "sponsored script",
+        "brief",
+        "brief checker",
+        "brand brief",
+        "influencer",
+        "sponsored post",
+        "script review",
+        "compliance",
+        "deepseek",
+        "briefcheck"
+      ]
+    }
+  ],
+  "version": "0.1.0"
+}

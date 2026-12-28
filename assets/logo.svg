@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="bcBoard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bcBg)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" fill="none" stroke="rgba(255,255,255,0.24)" stroke-width="3"/>
+  <!-- Brand Brief Clipboard -->
+  <rect x="48" y="50" width="160" height="164" rx="18" fill="url(#bcBoard)"/>
+  <rect x="92" y="36" width="72" height="26" rx="10" fill="#38BDF8" stroke="#FFFFFF" stroke-width="4"/>
+  <!-- Row 1: Covered Selling Point -->
+  <rect x="64" y="82" width="128" height="28" rx="8" fill="#DCFCE7"/>
+  <path d="M74 96 L80 102 L90 90" fill="none" stroke="#15803D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="100" y="92" width="76" height="8" rx="4" fill="#15803D"/>
+  <!-- Row 2: Covered Mandatory Disclosure -->
+  <rect x="64" y="120" width="128" height="28" rx="8" fill="#DBEAFE"/>
+  <path d="M74 134 L80 140 L90 128" fill="none" stroke="#1D4ED8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="100" y="130" width="66" height="8" rx="4" fill="#1D4ED8"/>
+  <!-- Row 3: Ad-Law Conflict Caught Early -->
+  <rect x="64" y="158" width="128" height="28" rx="8" fill="#FEF3C7"/>
+  <circle cx="82" cy="172" r="8" fill="#D97706"/>
+  <rect x="80.5" y="167" width="3" height="6" rx="1.5" fill="#FFFFFF"/>
+  <circle cx="82" cy="176" r="1.6" fill="#FFFFFF"/>
+  <rect x="100" y="168" width="72" height="8" rx="4" fill="#B45309"/>
+</svg>

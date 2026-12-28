@@ -1,0 +1,88 @@
+{
+  "name": "briefcheck",
+  "displayName": "Sponsored Script & Brief Checker · BriefCheck",
+  "displayNameShort": "Brief Checker · BriefCheck",
+  "displayNameZh": "商单脚本检查与Brief核对 · BriefCheck",
+  "displayNameMiniZh": "商单检查·BriefCheck",
+  "description": "Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your sponsored post or video script with quotes, flag missed selling points, ad-law conflicts and revision regressions. Local.",
+  "descriptionZh": "商单脚本检查与Brief核对：供达人把品牌方brief（Word、PDF、Excel）整理成核对清单，交稿前逐条对照广告脚本和种草文案，标出漏写卖点、广告法冲突和返稿修改是否改全，导出对照表；本机解析。",
+  "githubDescription": "Sponsored script & brief checker for DeepSeek Harness, Cursor & Claude Code. DeepSeek Harness 商单脚本检查、Brief核对与返稿修改追踪插件：verify brand brief requirements with quotes, catch ad-law conflicts and revision regressions locally.",
+  "capabilities": [
+    "Parse brand briefs (Word, PDF, Excel, text) into a locked requirement baseline with word-for-word brief quote anchors",
+    "Check sponsored posts, scripts and storyboards with deterministic checks plus BM25-retrieved quote-verified judgments",
+    "Flag brief requirements that conflict with advertising law or platform rules, with compliant rewrites and polite client messages",
+    "Parse Word comments.xml anchors and track revision rounds with sentence-level diff, out-of-scope flags and regression alerts",
+    "Export a traceability matrix (.xlsx) and revision summary locally; only needed masked snippets go to your model"
+  ],
+  "capabilitiesZh": [
+    "解析品牌方 brief（Word、PDF、Excel、文本）生成锁定基线清单，每条绑定原文引用",
+    "对广告脚本、种草文案和分镜表做确定性核对与 BM25 候选检索，模型引用逐字核验",
+    "识别违反广告法或平台规则的 brief 要求，给出合规替代说法与发给品牌方的沟通话术",
+    "解析 Word 批注锚点，追踪返稿轮次、句级 diff、超范围意见和已覆盖卖点的回归警告",
+    "在本机导出追踪矩阵（.xlsx）和本轮修改对照表；只把必要的打码片段交给你的模型"
+  ],
+  "keywords": [
+    "商单脚本检查",
+    "Brief核对",
+    "商单",
+    "商单脚本",
+    "广告脚本",
+    "brief核对",
+    "品牌方",
+    "达人",
+    "返稿",
+    "种草文案",
+    "脚本审核",
+    "交付核对",
+    "蒲公英",
+    "星图",
+    "sponsored script",
+    "brief",
+    "brief checker",
+    "brand brief",
+    "influencer",
+    "sponsored post",
+    "script review",
+    "compliance",
+    "deepseek",
+    "mcp",
+    "briefcheck"
+  ],
+  "coreTerms": [
+    "brief"
+  ],
+  "githubTopics": [
+    "brief",
+    "brief-checker",
+    "sponsored-script",
+    "influencer",
+    "creator-economy",
+    "brand-deal",
+    "content-review",
+    "ad-compliance",
+    "compliance",
+    "traceability",
+    "revision-tracking",
+    "docx",
+    "xlsx",
+    "chinese",
+    "dsh-plugin",
+    "deepseek",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/briefcheck.html",
+  "repository": "https://github.com/gifts1912/sponsored-script-brief-checker-briefcheck",
+  "packageNames": {
+    "harness": "dsh-sponsored-script-brief-checker-briefcheck",
+    "mcp": "sponsored-script-brief-checker-briefcheck-mcp"
+  },
+  "category": "productivity"
+}

@@ -1,2 +1,148 @@
-# sponsored-script-brief-checker-briefcheck
-Sponsored script &amp; brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your sponsored post or video script with quotes, flag missed selling points, ad-law conflicts and revision regressions. Local.
+# Sponsored Script & Brief Checker · BriefCheck
+
+Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your sponsored post or video script with quotes, flag missed selling points, ad-law conflicts and revision regressions. Local.
+
+![BriefCheck Overview](https://www.zhiyuanv.com/gifs/demo-briefcheck-en.gif)
+
+## Features
+
+- Parse brand briefs (Word, PDF, Excel, text) into a locked requirement baseline with word-for-word brief quote anchors
+- Check sponsored posts, scripts and storyboards with deterministic checks plus BM25-retrieved quote-verified judgments
+- Flag brief requirements that conflict with advertising law or platform rules, with compliant rewrites and polite client messages
+- Parse Word comments.xml anchors and track revision rounds with sentence-level diff, out-of-scope flags and regression alerts
+- Export a traceability matrix (.xlsx) and revision summary locally; only needed masked snippets go to your model
+
+# 商单脚本检查与Brief核对 · BriefCheck
+
+商单脚本检查与Brief核对：供达人把品牌方brief（Word、PDF、Excel）整理成核对清单，交稿前逐条对照广告脚本和种草文案，标出漏写卖点、广告法冲突和返稿修改是否改全，导出对照表；本机解析。
+
+![BriefCheck 中文界面演示](https://www.zhiyuanv.com/gifs/demo-briefcheck-zh.gif)
+
+## Install
+
+```bash
+dsh plugin --profile web add dsh-sponsored-script-brief-checker-briefcheck
+```
+
+### Claude Code, Codex and Cursor
+
+```bash
+npx -y sponsored-script-brief-checker-briefcheck-mcp@latest install
+```
+
+### VS Code, Cursor, Windsurf and TRAE Extension
+
+Install **`Sponsored Script & Brief Checker · BriefCheck`** (`inkmap.briefcheck-vscode`) from **VS Code Marketplace** or **Open VSX**, or download `briefcheck-0.1.0.vsix` from GitHub Releases, then click **BriefCheck** in the bottom status bar to open the local studio.
+
+## 能做什么
+
+- **多格式品牌方 Brief 解析与锁定基线（`bc_extract_requirements` / `bc_save_requirements`）**：本机直接解析品牌方发来的 `.docx`、`.pdf`、`.xlsx`、`.md`、`.txt` 或粘贴的微信群沟通记录，按 8 大维度（必提卖点、禁用竞品词、话题/@/优惠码格式、字数与口播时长规格、画面分镜、排期、商单与 AI 报备声明、语气调性）生成 `R1..Rn` 清单；每条强制核验 Brief 原文逐字引用，锁定基线 `v1` 后再改自动升为 `v1.1` 并留存变更记录。
+- **确定性硬查 + BM25 逐字引文核验（`bc_check_draft` / `bc_submit_verdicts`）**：禁说词（含繁简与谐音变体）、必带 `#话题`、`@账号`、优惠码、字数、按语速估算的口播秒数、品牌与型号拼写（编辑距离 `≤2` 近似错字提醒）全部由本机代码确定性硬判；画面/出镜类要求诚实标为“需人工确认画面”；语义卖点由 BM25 检索候选句段，模型提交 `covered / partial` 时必须附脚本原文逐字引文，伪造引用或错引 Brief 原话一律按“证据不符”退回。
+- **甲方 Brief 违规冲突预警与得体沟通话术**：当品牌方 Brief 自身要求写出“全网最低价”“100%根治”“加微信私聊”等违反《广告法》或平台规则的表述时，单独标出冲突法条依据、合规替代写法，以及一段可直接复制发给品牌方/媒介的得体确认话术。
+- **Word 批注锚点解析、超纲意见识别与返稿回归警告（`bc_add_feedback_round` / `bc_check_round`）**：直接解析返稿 Word 文档 `word/comments.xml` 中的批注内容、批注人及指向的原稿锚点句子；对比 `v1 -> v2` 句级差异，自动识别**超出原锁定 Brief 范围的新增要求（`out_of_scope`）**、**超过约定免费修改轮次提醒**，以及**改 `v2` 时误删 `v1` 已通过必提卖点的回归警告**。
+- **三工作表 Excel 交付追踪单导出（`bc_export_report`）**：一键导出含“项目总览、逐条核对与冲突沟通表、返稿轮次与回归记录”三张工作表的 `.xlsx` 对照单、Markdown 摘要或离线 `.zip` 项目包。
+
+## 隐私与安全边界
+
+- **未公开新品 Brief 全程留在本机**：新品参数、报价、保密卖点与排期文档均在本机解析存储（`~/.briefcheck/projects/`），在向宿主模型请求语义判断前自动对联系人姓名、手机号、微信号、邮箱与内部报价打码。
+- **不承诺法律合规或甲方必过稿**：BriefCheck 旨在帮创作者交稿前堵住漏项与明显红线冲突，不构成法律意见。
+- **匿名计数统计**：本机服务仅向 `zhiyuanv.com` 请求账号登录、开通与许可证校验，并上报不含任何 Brief 内容、脚本正文或文件名的匿名功能调用计数；纯声明技能包零网络请求、零统计上报。
+
+## 在哪里用
+
+| 宿主 | 用法 |
+| --- | --- |
+| DeepSeek Harness | 原生插件包 `dsh-sponsored-script-brief-checker-briefcheck`：注入模型技能与原生工具，右侧栏窄屏审校工作台支持一键示例、交互核对与本机导出，以及 `/briefcheck` 快捷指令 |
+| Claude Code、Codex、Cursor | 运行 `npx -y sponsored-script-brief-checker-briefcheck-mcp@latest install` 登记本机 MCP 服务，在对话中直接调用 BriefCheck 工具链 |
+| VS Code / Windsurf / TRAE | 安装 `inkmap.briefcheck-vscode` 扩展，点击底部状态栏 `BriefCheck` 打开本机可视化工作台 |
+| 命令行与本机页面 | 见下方 Example 示例命令 |
+
+## Example
+
+Open the product page for live demonstrations, specifications, and the current version: https://zhiyuanv.com/briefcheck.html
+
+```bash
+briefcheck bc_extract_requirements --brief ./brand-brief.docx --platform xhs --brand "AquaGlow" --json
+briefcheck bc_check_draft --project <projectId> --draft ./script-v1.md --version v1 --json
+briefcheck bc_add_feedback_round --project <projectId> --draft ./script-v2.md --comments-docx ./client-comments.docx --json
+briefcheck bc_export_report --project <projectId> --format xlsx --out ./briefcheck-matrix.xlsx --json
+briefcheck serve
+```
+
+### Standard MCP Configuration
+
+```json
+{
+  "mcpServers": {
+    "briefcheck": {
+      "command": "npx",
+      "args": ["-y", "sponsored-script-brief-checker-briefcheck-mcp@latest", "mcp"]
+    }
+  }
+}
+```
+
+## 价格
+
+内置双语交互示例永久免费；免登录可免费处理 **5 份**自己的内容（同一份内容反复修改、复核与导出不重复扣次数）。
+
+开通 **BriefCheck Pro** 后不限次数：国内 **¥39.9 / 年**（微信支付一次付清一年有效，到期不自动扣费）；海外 **$19.9 / 年**（银行卡按年订阅，可随时取消）。价格与权益说明以 https://zhiyuanv.com/briefcheck.html 为准。
+
+## 局限说明
+
+- 扫描版纯图片 PDF（无文字层）无法直接提取文本，工具会按页提示请改传可复制文字的 PDF、Word 或粘贴文本。
+- 画面分镜（如“第 3 秒特写产品质地”）无法仅凭文字脚本确认成片画面，工具会统一列为 `manual_confirm` 供交片前人工勾选。
+
+<!-- related-plugins:start (generated by scripts/sync-related-plugins.mjs; edit scripts/related-plugins.json instead) -->
+## More plugins from Zhiyuan Vision · 同作者的其他插件
+
+Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the same team. If this one helps, a ⭐ on its repository helps others find it. 同一团队的其他插件，觉得有用欢迎到仓库点个 ⭐。
+
+- **[AI Notes & To-Do for Focus · NoteHandoff](https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff)** — AI笔记·待办·任务交接 · NoteHandoff
+- **[Markdown Mindmap · Inkmap](https://github.com/gifts1912/markdown-mindmap-inkmap)** — Markdown 思维导图 · Inkmap
+- **[AI Humanizer & Chinese Rewrite · PlainTone](https://github.com/gifts1912/ai-humanizer-chinese-rewrite-plaintone)** — 去AI味改写与文章润色 · PlainTone
+- **[AI Slop UI Linter & WCAG Contrast · DomCraft](https://github.com/gifts1912/frontend-ui-design-linter-domcraft)** — 前端去AI味与UI规范检查 · DomCraft
+- **[Git Diff Review & Split Commit · ClaimDiff](https://github.com/gifts1912/ClaimDiff)** — AI代码审查与Git拆分提交 · ClaimDiff
+- **[AI Chat History & Session Handoff · WarmPass](https://github.com/gifts1912/ai-chat-history-resume-session-handoff-claude-code-codex-cursor-warmpass)** — AI 对话历史续聊与会话迁移 · WarmPass
+
+<details>
+<summary>All 41 plugins · 全部 41 个插件</summary>
+
+- **[i18n Missing Keys & Locale Sync · GlotGrid](https://github.com/gifts1912/GlotGrid)** — 国际化漏翻检查与硬编码扫描 · GlotGrid
+- **[Visual Regression & E2E Testing · ProofStage](https://github.com/gifts1912/ProofStage)** — 视觉回归测试与截图对比 · ProofStage
+- **[Visual Data Pipeline & DAG Workflow · WireDag](https://github.com/gifts1912/WireDag)** — 可视化工作流与数据管道增量重跑 · WireDag
+- **[Token Cost Estimate & Budget Limit · TokenLid](https://github.com/gifts1912/token-cost-budget-limit-tokenlid)** — Token费用预估与预算止损 · TokenLid
+- **[Undo Delete & File Snapshot · UndoVault](https://github.com/gifts1912/undo-delete-file-snapshot-undovault)** — AI误删恢复与文件快照回滚 · UndoVault
+- **[Secret Scan & SBOM License Check · ShipShield](https://github.com/gifts1912/ShipShield)** — 密钥泄露检查与代码安全扫描 · ShipShield
+- **[Codebase Graph & Blast Radius · ArchLens](https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens)** — 代码依赖图与改动影响分析 · ArchLens
+- **[ER Diagram & SQL Migration Risk · SchemaDock](https://github.com/gifts1912/SchemaDock)** — 数据库ER图与SQL迁移风险检查 · SchemaDock
+- **[Citation & Reference Checker · CiteProof](https://github.com/gifts1912/citation-reference-checker-citeproof)** — 参考文献核查与虚假引用检查 · CiteProof
+- **[Duplicate Invoice & Expense Report · InvoSift](https://github.com/gifts1912/invoice-duplicate-expense-report-invosift)** — 电子发票查重与报销表 · InvoSift
+- **[Thesis Defense PPT & Slides · DefenseDeck](https://github.com/gifts1912/thesis-defense-ppt-defensedeck)** — 论文答辩PPT与开题报告PPT · DefenseDeck
+- **[Research Paper & PDF Translator · PaperLucid](https://github.com/gifts1912/pdf-translator-research-paper-translation-bilingual-paperlucid)** — 英文论文翻译与PDF文献翻译 · PaperLucid
+- **[Journal Figure & Three-Line Table · PaperPlot](https://github.com/gifts1912/scientific-figure-three-line-table-paperplot)** — 论文作图与三线表 · PaperPlot
+- **[Thesis Format & Word Template · ThesisFit](https://github.com/gifts1912/thesis-format-word-template-thesisfit)** — 毕业论文排版与论文格式调整 · ThesisFit
+- **[Resume Optimizer & JD Match · CVTailor](https://github.com/gifts1912/resume-optimizer-jd-match-cvtailor)** — 简历优化与JD岗位匹配 · CVTailor
+- **[Payslip Generator & Payroll Split · PaySlice](https://github.com/gifts1912/payslip-payroll-split-payslice)** — 工资条拆分与工资表加密 · PaySlice
+- **[Exam Paper Maker & Quiz Builder · ExamPress](https://github.com/gifts1912/exam-paper-quiz-builder-exampress)** — 试卷排版与题库组卷 · ExamPress
+- **[Official Document Format & Gongwen · RedMast](https://github.com/gifts1912/gongwen-official-document-format-redmast)** — 公文排版与公文格式检查 · RedMast
+- **[Tender Compliance & Bid Checker · BidMatch](https://github.com/gifts1912/tender-bid-checker-bidmatch)** — 标书检查与投标文件响应核对 · BidMatch
+- **[Grade Analysis & Student Comments · GradeNote](https://github.com/gifts1912/grade-analysis-student-comments-gradenote)** — 成绩分析与学生评语生成 · GradeNote
+- **[Shenlun Essay Grading & Feedback · ScoreLens](https://github.com/gifts1912/shenlun-essay-grading-scorelens)** — 申论批改与采分点分析 · ScoreLens
+- **[WeChat Markdown & Article Format · WeLayout](https://github.com/gifts1912/wechat-markdown-article-format-welayout)** — 公众号排版与Markdown转公众号 · WeLayout
+- **[Content Repurpose & Cross-Post · CrossPost](https://github.com/gifts1912/multi-platform-content-repurpose-crosspost)** — 一稿多发与公众号转小红书 · CrossPost
+- **[Banned Words & Ad Compliance · PostGuard](https://github.com/gifts1912/banned-words-ad-compliance-postguard)** — 违禁词检测与广告法极限词 · PostGuard
+- **[Writing Style & Content Analytics · PenPrint](https://github.com/gifts1912/writing-style-content-analytics-penprint)** — 写作风格学习与账号复盘 · PenPrint
+- **[Video to Notes & Lecture Notes · LectureTrace](https://github.com/gifts1912/video-to-notes-lecture-notes-course-summary-lecturetrace)** — 网课笔记与视频转讲义 · LectureTrace
+- **[PDF, Word, Excel & PPT Viewer · DocPeek](https://github.com/gifts1912/pdf-word-excel-ppt-docx-wps-office-document-viewer-preview-docpeek)** — Office文档预览与PDF预览 · DocPeek
+- **[Image Viewer & GIF Player · PixPeek](https://github.com/gifts1912/image-photo-viewer-gif-player-psd-raw-pixpeek)** — 图片查看器与动图播放 · PixPeek
+- **[Video Player & Audio Player · PlayPeek](https://github.com/gifts1912/video-audio-music-media-player-preview-playpeek)** — 视频播放器与音乐播放器 · PlayPeek
+- **[Excel Data Cleaning & Pivot · SheetForge](https://github.com/gifts1912/SheetForge)** — Excel表格数据清洗与数据透视表 · SheetForge
+- **[API Contract Drift & OpenAPI Mock · PactPulse](https://github.com/gifts1912/PactPulse)** — 接口调试与前后端联调 · PactPulse
+- **[AI Refactor & Regression Guard · KeepFix](https://github.com/gifts1912/code-refactoring-regression-guardrail-git-bug-fix-keepfix)** — AI代码重构防回归与Bug修复保护 · KeepFix
+- **[Software Copyright & Source Code · CopyReg](https://github.com/gifts1912/software-copyright-ruanzhu-copyreg)** — 软著申请材料与软著源代码整理 · CopyReg
+- **[Figma to Code & Design QA · MockMend](https://github.com/gifts1912/figma-to-code-design-qa-mockmend)** — 设计稿还原度检查与Figma转代码 · MockMend
+- **[Demo Video Maker & Screen Recorder · DemoRedo](https://github.com/gifts1912/product-demo-video-maker-screen-recorder-demoredo)** — 产品演示视频制作与自动录屏 · DemoRedo
+
+</details>
+<!-- related-plugins:end -->

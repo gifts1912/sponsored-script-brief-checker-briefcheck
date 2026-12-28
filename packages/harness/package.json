@@ -1,0 +1,80 @@
+{
+  "name": "dsh-sponsored-script-brief-checker-briefcheck",
+  "version": "0.1.0",
+  "description": "Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your sponsored post or video script with quotes, flag missed selling points, ad-law conflicts and revision regressions. Local.",
+  "homepage": "https://zhiyuanv.com/briefcheck.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/sponsored-script-brief-checker-briefcheck.git",
+    "directory": "packages/harness"
+  },
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "商单脚本检查",
+    "Brief核对",
+    "商单",
+    "商单脚本",
+    "广告脚本",
+    "brief核对",
+    "品牌方",
+    "达人",
+    "返稿",
+    "种草文案",
+    "脚本审核",
+    "交付核对",
+    "蒲公英",
+    "星图",
+    "sponsored script",
+    "brief",
+    "brief checker",
+    "brand brief",
+    "influencer",
+    "sponsored post",
+    "script review",
+    "compliance",
+    "deepseek",
+    "mcp",
+    "briefcheck"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "bin",
+    "skills",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
