@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "sponsored-script-brief-checker-briefcheck-mcp@0.1.4",
+        "sponsored-script-brief-checker-briefcheck-mcp@0.1.3",
         "mcp"
       ]
     }
