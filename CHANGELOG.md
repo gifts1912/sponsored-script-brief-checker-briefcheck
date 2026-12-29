@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6 (2026-12-29)
+
+- Upgrade bilingual ASO display name, search keywords, real-UI documentation, and DeepSeek Harness integration metadata.
+
 ## [0.1.5] - 2026-12-29
 
 - Improved bilingual search metadata, Inkmap-style interactive walkthrough GIFs, and DeepSeek Harness discovery indexing.
