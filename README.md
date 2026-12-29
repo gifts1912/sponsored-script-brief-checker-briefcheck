@@ -1,6 +1,6 @@
 # Sponsored Script & Brief Checker · BriefCheck
 
-Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your sponsored post or video script with quotes, flag missed selling points, ad-law conflicts and revision regressions. Local.
+Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a checklist, verify each item in your influencer sponsored post or video script with quotes, flag missed points, ad-law conflicts and revision regressions locally.
 
 ![BriefCheck Overview](https://www.zhiyuanv.com/gifs/demo-briefcheck-en.gif)
 
@@ -14,7 +14,7 @@ Sponsored script & brief checker: turn a brand brief (Word, PDF, Excel) into a c
 
 # 商单脚本检查与Brief核对 · BriefCheck
 
-商单脚本检查与Brief核对：供达人把品牌方brief（Word、PDF、Excel）整理成核对清单，交稿前逐条对照广告脚本和种草文案，标出漏写卖点、广告法冲突和返稿修改是否改全，导出对照表；本机解析。
+商单脚本检查与Brief核对：把甲方brief、品牌方brief（Word/PDF/Excel）拆成清单，供蒲公英、星图达人交稿前对照广告脚本与种草文案，标出漏写卖点、广告法冲突和返稿修改是否改全并导出表；本机解析。
 
 ![BriefCheck 中文界面演示](https://www.zhiyuanv.com/gifs/demo-briefcheck-zh.gif)
 
