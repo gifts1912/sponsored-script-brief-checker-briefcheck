@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4 (2026-12-29)
+
+- Count completed CLI extraction, review, comparison and export operations without counting demos.
+
 ## 0.1.3 (2026-12-28)
 
 - Re-published package version (`0.1.3`) to supersede a staged npm registry conflict on `0.1.2` so `sponsored-script-brief-checker-briefcheck-mcp`, Official MCP Registry (`com.zhiyuanv/briefcheck`), and LobeHub MCP stay aligned.
