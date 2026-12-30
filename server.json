@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/briefcheck",
   "title": "Sponsored Script & Brief Checker · BriefCheck",
   "description": "Sponsored script & brief checker: turn brand briefs into checklists and verify scripts locally.",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "websiteUrl": "https://zhiyuanv.com/briefcheck.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "sponsored-script-brief-checker-briefcheck-mcp",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "transport": {
         "type": "stdio"
       },
